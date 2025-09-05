@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<listeners>
+<listener class-name="org.uncommons.reportng.HTMLReporter"></listener>
+<listener class-name="org.uncommons.reportng.JUnitXMLReporter"></listener>
+</listeners>
+
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testNGDemo.TestScenarios9"/>
+      <class name="testNGDemo.TestScenarios7"/>
+      <class name="testNGDemo.TestScenarios8"/>
+      <class name="testNGDemo.TestScenarios"/>
+      <class name="org.xyz.autoproject.HandleBrowserOperations"/>
+      <class name="org.xyz.autoproject.SauceDemoAuto"/>
+      <class name="testNGDemo.TestScenarios2"/>
+      
+      <class name="testNGDemo.TestScenarios5"/>
+      <class name="testNGDemo.TestScenarios6"/>
+      <class name="testNGDemo.TestScenarios3"/>
+      <class name="testNGDemo.TestScenarios4"/>
+      <class name="testNGDemo.TestScenarios12"/>
+      <class name="testNGDemo.TestScenarios13"/>
+      <class name="testNGDemo.TestScenarios10"/>
+      <class name="testNGDemo.TestScenarios11"/>
+   
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
